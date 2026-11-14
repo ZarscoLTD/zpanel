@@ -8,7 +8,7 @@ Email, DNS, FTP, the app store, resellers and hosting plans, selling hosting wit
 the virus scanner, Docker, the terminal, signed automatic updates and help from our team are in the full ZARS Panel
 (a paid licence per server): https://panel.zarsx.in - prices: https://panel.zarsx.in/pricing - compare the editions: https://panel.zarsx.in/#compare
 
-Community edition 2.2.0 by Zars Company (ZARSCO). Free to use, no licence key and no fee (see LICENSE for the short terms).
+Community edition 2.3.0 by Zars Company (ZARSCO). Free to use, no licence key and no fee (see LICENSE for the short terms).
 
 ## Install (fresh Ubuntu 22.04 / 24.04 or Debian 12 server, as root)
 
