@@ -10,6 +10,14 @@ the virus scanner, Docker, the terminal, signed automatic updates and help from 
 
 Community edition 2.3.0 by Zars Company (ZARSCO). Free to use, no licence key and no fee (see LICENSE for the short terms).
 
+## People also search for
+
+Free hosting control panel, free cPanel alternative, Webuzo alternative, Plesk alternative, DirectAdmin alternative, CyberPanel
+alternative, HestiaCP alternative, aaPanel alternative, VPS control panel, web hosting panel for Ubuntu and Debian, free SSL with
+Let's Encrypt, PHP website hosting panel, server management panel, website and database manager, backup and firewall panel.
+
+All ZARSX products: https://insights.zarsx.in/products
+
 ## Install (fresh Ubuntu 22.04 / 24.04 or Debian 12 server, as root)
 
     bash install/install.sh            # optional: --port 9443  --no-firewall
