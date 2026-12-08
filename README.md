@@ -16,7 +16,7 @@ Free hosting control panel, free cPanel alternative, Webuzo alternative, Plesk a
 alternative, HestiaCP alternative, aaPanel alternative, VPS control panel, web hosting panel for Ubuntu and Debian, free SSL with
 Let's Encrypt, PHP website hosting panel, server management panel, website and database manager, backup and firewall panel.
 
-All ZARSX products: https://insights.zarsx.in/products
+All Zarsx products: https://insights.zarsx.in/products
 
 ## Install (fresh Ubuntu 22.04 / 24.04 or Debian 12 server, as root)
 
